@@ -91,3 +91,9 @@ analytical proof supplies the diamond-norm guarantee for arbitrary references.
 ## Checks for the sister results
 
 The [rank and contamination comparison](../science/flat_rank_training.md) uses the existing clean verification above. The [joint finite-instance suite](https://github.com/GoGoKo699/Collective-Quantum-Programming/blob/main/verification/check_contamination.py) checks the shared-density construction, the balanced recognition risk, and its contrast with reference-stable reflection programming.
+
+## Sharp finite-copy precision
+
+Run `python verification/check_finite_precision.py`. The check constructs the sum of star swaps on explicit tensor spaces, verifies the exact conditional mean and variance using complex density matrices, tests dephasing of the test under the induced effect, and checks compatible pure-state witnesses with their common contaminated training density. The second block calculates the exact dimension-based branch probabilities and weighted Bayes risk using integer hook-content formulas. It checks the rare-tail likelihood and Markov bound for representative budgets, ranks and dimensions, including zero copies.
+
+The script does not model gate or storage noise, verify global priority, or prove the asymptotic theorem. See [finite-copy precision](../science/finite_precision.md) for the analytical scope.

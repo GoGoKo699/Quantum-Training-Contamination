@@ -10,42 +10,53 @@
     {
       "path": "README.md",
       "index": 9,
+      "source_sha256": "f5d05f2360d13754643c58e145ac51b463249ae3b1a46075431eabeaa67fb898",
+      "required_text": [
+        "Θ",
+        "max",
+        "−1/3",
+        "−1/2"
+      ]
+    },
+    {
+      "path": "README.md",
+      "index": 14,
       "source_sha256": "d8bc3dac4148340462292fc48c355f969380b967e796ee560f4e98d3e3a1d957",
       "expected_text": "\n  R\n  ≤\n  ε\n  ,\n  \n    \n  \n  N\n  =\n  O\n  \n    \n  \n  \n    (\n    \n      \n        \n          log\n          2\n        \n        ⁡\n        (\n        1\n        \n          /\n        \n        ε\n        )\n      \n      \n        \n          a\n          2\n        \n        \n          ε\n          3\n        \n      \n    \n    )\n  \n  ,\n"
     },
     {
       "path": "README.md",
-      "index": 15,
+      "index": 20,
       "source_sha256": "b5a577f375c643f46d9d4a12dce42ab16e4c7df947a45727bb1f4aa0350d7271",
       "expected_text": "\n  1\n  \n    /\n  \n  d\n  <\n  a\n  ≤\n  1\n"
     },
     {
       "path": "README.md",
-      "index": 18,
+      "index": 23,
       "source_sha256": "9db505ccbe9bb2cc494fe0df582cef0fa07c378888daf70ce790b651476867a2",
       "expected_text": "\n  \n    1\n    −\n    q\n  \n  +\n  \n    \n      ⌊\n      d\n      q\n      ⌋\n    \n    \n      d\n    \n  \n  +\n  \n    q\n    −\n    \n      \n        ⌊\n        d\n        q\n        ⌋\n      \n      d\n    \n  \n  =\n  \n    a\n    \n      −\n      1\n      \n        /\n      \n      2\n    \n  \n  .\n"
     },
     {
       "path": "README.md",
-      "index": 19,
+      "index": 24,
       "source_sha256": "ace6b979faa623a7f5b5c0700c884051ea8f6c64de270ff5587d38a2aa9afcec",
       "expected_text": "\n  \n    R\n    ∞\n  \n  (\n  d\n  ,\n  a\n  )\n  =\n  \n    \n      1\n      \n        /\n      \n      d\n      +\n      \n        q\n        d\n      \n      (\n      a\n      )\n    \n    2\n  \n  .\n"
     },
     {
       "path": "README.md",
-      "index": 22,
+      "index": 27,
       "source_sha256": "842aba38c579babd186f86b27cc28110213bfaf2da890c6dc566a7f9534661f6",
       "expected_text": "\n  0\n  <\n  η\n  ≤\n  1\n  \n    /\n  \n  4\n"
     },
     {
       "path": "README.md",
-      "index": 28,
+      "index": 33,
       "source_sha256": "4a452fa6c9f7311c7ab6ac5917df8b22533f87fe4ae7c801607d3ee927b324d2",
       "expected_text": "\n  a\n  >\n  1\n  \n    /\n  \n  2\n"
     },
     {
       "path": "README.md",
-      "index": 36,
+      "index": 41,
       "source_sha256": "f39b4221a1b96ebd7fdbaa41b1c913dd70fb5c1d2808353ff9244c5296b4cf90",
       "expected_text": "\n  Θ\n  \n    \n  \n  \n    (\n    min\n    \n      {\n      1\n      ,\n      \n        \n          r\n          2\n        \n        N\n      \n      +\n      \n        \n          min\n          {\n          \n            x\n            2\n          \n          ,\n          x\n          ,\n          r\n          }\n        \n        r\n      \n      }\n    \n    )\n  \n  .\n"
     },
@@ -678,6 +689,17 @@
       "index": 123,
       "source_sha256": "e0752099dde00005114358b8991a2e2a84d551f010361af3afe16cf721f429bf",
       "expected_text": "\n  R\n  ≤\n  \n    1\n    \n      2\n      d\n    \n  \n  +\n  \n    \n      η\n      2\n    \n    \n      2\n      \n        a\n        2\n      \n    \n  \n  +\n  δ\n  ,\n  \n    \n  \n  N\n  =\n  O\n  \n    \n  \n  \n    (\n    \n      δ\n      \n        −\n        1\n      \n    \n    \n      log\n      2\n    \n    ⁡\n    (\n    1\n    \n      /\n    \n    δ\n    )\n    )\n  \n  .\n"
+    },
+    {
+      "path": "science/finite_precision.md",
+      "index": 10,
+      "source_sha256": "c180582f6a030b5783d23cd70a35532abe154051effeaf51b1484c91cc9957f2",
+      "required_text": [
+        "Θ",
+        "max",
+        "−1/3",
+        "−1/2"
+      ]
     },
     {
       "path": "science/interpretation.md",

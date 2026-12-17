@@ -13,6 +13,7 @@ The single educational anchor is **John Watrous, *The Theory of Quantum Informat
 | Translate the chosen textbook into this problem | [Watrous bridge and verified reading locations](WATROUS_BRIDGE.md) |
 | Understand the dependencies of the complete scientific story | [30-milestone understanding map](MILESTONES.md) |
 | Check the precise claims and assumptions | [Operational model](../science/model.md) |
+| Understand the optimal finite-copy precision order | [Collective threshold and rare-tail converse](../science/finite_precision.md) |
 | Follow the exact information limit and its source ambiguity | [Precision floor](../science/precision_floor.md) |
 | Isolate what noncommuting contamination changes | [Commuting comparison](../science/commuting_comparison.md) |
 | Connect the theorem to stored specimens and known gates | [Finite-copy construction](../science/finite_copy.md) and [resources](../science/resources.md) |
@@ -21,4 +22,4 @@ The single educational anchor is **John Watrous, *The Theory of Quantum Informat
 
 The tutorial develops the pure-source experiment. The milestone map extends that route to balanced-rank recognition, including the matched finite-copy rates and the distinction between recognition error and reflection error.
 
-The worked qubit example first supplies the exact training matrix to explain its optimal limiting decision. It then connects that decision to the existing finite-copy spectral filter, which receives specimens rather than a classical eigenbasis. The exact limiting law, sufficient finite-copy budgets and train–test memory comparison retain their separate guarantees.
+The worked qubit example first supplies the exact training matrix to explain its optimal limiting decision. It then connects that decision to the existing finite-copy spectral filter, which receives specimens rather than a classical eigenbasis. The exact limiting law, sufficient finite-copy budgets, matched fixed-contamination precision order and train–test memory comparison retain their separate guarantees.

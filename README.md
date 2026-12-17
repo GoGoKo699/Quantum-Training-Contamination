@@ -12,6 +12,20 @@ where the hidden contaminant $`\sigma`$ is arbitrary. All training specimens arr
 
 The learner retains the training specimens and consumes them in a circuit of known partial SWAPs, phase estimation, measurements and classical thresholding. It returns one prediction without reconstructing the clean state. This repository gives the finite construction and its resource costs, then determines the prediction error that remains when different clean sources emit exactly the same training density matrix.
 
+## Sharp finite-copy precision at fixed contamination
+
+For every fixed $`0 \lt a \lt1`$ and $`d\ge2`$ the optimal joint quantum decision has expected total risk
+
+```math
+R_N^{\rm Q}(d,a)=\Theta_a\!\left(
+\max\{(N+1)^{-1/3},d^{-1/2}\}
+\right).
+```
+
+The constants are uniform over training budget and dimension at that fixed clean fraction. In sufficiently large dimension, the copy budget for risk $`\varepsilon`$ is therefore $`\Theta_a(\varepsilon^{-3})`$. In contrast, clean pure-state training has inverse-linear precision cost. The [finite-copy theorem](science/finite_precision.md) provides the matching all-measurement converse and a threshold measurement of the known sum of training–test SWAPs. The mechanism is a weak unknown high-rank component of the clean test, which is hard to recognize without admitting too much background.
+
+The learner stores all supplied specimens until the test, then jointly measures the sum of training–test SWAPs above a threshold. One implementation uses phase estimation of a known swap-sum Hamiltonian with counted controlled partial swaps, not a controlled unknown preparation. The theorem does not claim uniform constants as the contamination vanishes, or an optimal approach to the exact finite-dimensional floor. The previous density-matrix simulation construction below remains useful for explicit contamination-dependent sufficient bounds.
+
 ## Implement the finite learner
 
 The [circuit guide](science/learner_circuit.md) specifies the registers, copy allocation, gates and decision rule. The input is physical quantum specimens with a known clean fraction; the gate sequence uses no classical description of their unknown states. The spectral filter requires no eigenvalue-gap promise.
@@ -36,7 +50,7 @@ when $`d\ge8/(a\varepsilon^2)`$. At fixed clean fraction and target risk, this s
 
 With $`n=\lceil\log_2d\rceil`$, the stored training alone occupies $`Nn`$ qubits. The active processor uses two specimen-sized registers, a phase register and constant auxiliary space. [The resource account](science/resources.md) separately charges total storage, known gates, finite gate synthesis and every source preparation. The specimens are consumed for this prediction, and storage and processing are ideal apart from the stated synthesis errors.
 
-The finite circuit gives achievable error bounds. The exact law below describes the optimal limiting error at fixed dimension and clean fraction as the training budget grows; it is a separate result.
+The density-matrix simulation circuit gives achievable error bounds. The new collective threshold theorem above supplies a matching finite-copy order at fixed nonzero contamination. The exact law below describes the optimal limiting error at fixed dimension and clean fraction as the training budget grows; it is a separate result.
 
 ## The exact prediction limit
 
@@ -81,11 +95,12 @@ At fixed $`r,a`$ with $`x\lt1`$, their exact excess over the oracle tends to $`(
 |---|---|
 | What do I prepare, apply and measure? | [Circuit guide](science/learner_circuit.md), then the [finite-copy proof](science/finite_copy.md) and [resource charges](science/resources.md) |
 | What is the task, and how accurately can any learner solve it? | [Pure-source model](science/model.md), [exact precision proof](science/precision_floor.md) and [commuting comparison](science/commuting_comparison.md) |
+| How rapidly can a limited sample budget lower the pure-source risk? | [Sharp finite-copy precision](science/finite_precision.md) |
 | What changes for a clean source with higher rank? | [Flat-rank recognition](science/flat_rank_training.md), including its distinct coherent and measurement-first constructions |
 
 [llms.txt](llms.txt) maps these questions to the authoritative statements for automated readers.
 
-The exact scalar Rényi-entropy/variation extremal is inherited from Rioul. Ensemble nonuniqueness, minimax theory, sample-based Hamiltonian simulation and clean quantum-reference advantages are established ingredients. The contribution here is their operational connection to the solved contaminated-training prediction limit and its noncommuting-source consequence. [Related work](references/related_work.md) and [bibliography](references/references.bib) identify the dependencies and nearby tasks.
+The exact scalar Rényi-entropy/variation extremal is inherited from Rioul, and the clean-tail likelihood and star-swap content spectrum are inherited from Quantum Classification Rank Limits. Ensemble nonuniqueness, minimax theory, sample-based Hamiltonian simulation and clean quantum-reference advantages are established ingredients. The contribution here is their operational connection to the solved contaminated-training prediction limit, its noncommuting-source consequence, and the matching finite-copy precision law. [Related work](references/related_work.md) and [bibliography](references/references.bib) identify the dependencies and nearby tasks.
 
 ## Learn the project
 

@@ -73,7 +73,13 @@ The coherent algorithm consumes training specimens to implement a spectral decis
 
 This sample comparison allows arbitrary collective quantum processing during the compilation stage and unlimited classical records and computation. It concerns the information retained across the train–test boundary. It does not assert that every classical algorithm on classically specified features needs exponentially many examples.
 
-The [resource account](resources.md) retains the actual source-preparation cost, all offline training storage, controlled-swap gates, phase estimation, finite gate synthesis and the single consumed test. At errors approaching the $`\eta/\sqrt d`$ floor, the stated sufficient sample bound can grow polynomially with $`d`$. No optimal finite-copy precision law, experimental crossover or unconditional total-runtime advantage is inferred from the fixed-accuracy sample separation.
+The [resource account](resources.md) retains the actual source-preparation cost, all offline training storage, controlled-swap gates, phase estimation, finite gate synthesis and the single consumed test. At errors approaching the $`\eta/\sqrt d`$ floor, the stated sufficient sample bound can grow polynomially with $`d`$. The fixed-accuracy copy separation alone does not establish an experimental crossover or unconditional total-runtime advantage. The [matching finite-copy theorem](finite_precision.md) obtains the optimal precision order from a distinct argument.
+
+## Why the finite-copy precision law is cubic
+
+The precision floor concerns infinitely many training samples at fixed dimension. At a fixed positive contamination fraction, the [finite-copy law](finite_precision.md) instead combines the dimension floor with an independent $`(N+1)^{-1/3}`$ error scale. An adversary puts a weak portion of the clean test in an unknown support of rank $`r`$. The rarity of a positive test in that support makes equal-prior flat-source classification insufficient: the tail decision needs likelihood of order $`r`$, reached only at a sample budget of order $`r^3`$ in this worst-case family. The known swap-sum threshold bounds the accepted background while controlling missed clean weight, and matches that order.
+
+This changes the optimal copy cost from inverse-linear at $`a=1`$ to inverse-cubic for any fixed $`a \lt1`$ in sufficiently large dimension. It does not identify the crossover as $`a`$ tends to one, or the exact rate of convergence to the limiting floor at fixed dimension.
 
 ## Attribution and reach
 

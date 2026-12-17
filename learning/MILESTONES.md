@@ -204,7 +204,7 @@ Watrous supplies the foundations. Rioul’s sharp scalar Rényi/variation fronti
 - **Phase:** narrative/innovation.
 - **Central question:** What does the $`d^{-1/2}`$ expansion say, and what does it leave unproved?
 - **Understanding target:** Explain the controlled fractional-grid remainder and the fixed-$`a`$ coefficient $`(a^{-1/2}-1)/2`$. Distinguish vanishing absolute error from the growing ratio to the $`d^{-1}`$ oracle error, and preserve the order $`N\to\infty`$ before $`d\to\infty`$.
-- **Dependencies and story role:** M18, M20, M21; this gives the exact law its asymptotic meaning without asserting a joint finite-$`N,d,a`$ theorem.
+- **Dependencies and story role:** M18, M20, M21; this gives the exact law its asymptotic meaning without treating the ordered limit as a joint finite-$`N,d,a`$ theorem. The later finite-copy theorem closes the fixed-$`a`$ order.
 - **Conceptual connection:** The information limit, its dimension expansion and the cost of approaching it are separate mathematical statements.
 - **Source pointers:** [Precision floor: fixed clean fraction](../science/precision_floor.md#fixed-clean-fraction-and-growing-dimension); [interpretation: absolute and relative error](../science/interpretation.md#absolute-error-and-relative-oracle-accuracy).
 
@@ -256,17 +256,17 @@ Watrous supplies the foundations. Rioul’s sharp scalar Rényi/variation fronti
 ### M28 — Which finite-copy bound applies at the requested precision
 
 - **Phase:** narrative/innovation.
-- **Central question:** How do the arbitrary-clean-fraction, fine-precision and leading-eigenvector branches fit the two precision scales?
-- **Understanding target:** Read F2, F3a and F3b with their dimension and error regimes. Distinguish risk from excess, fixed precision from precision shrinking with $`d`$, and sufficient budgets from an optimal joint law. Explain why substituting the limiting $`\eta/\sqrt d`$ scale can make the stated copy upper bound grow with dimension.
+- **Central question:** Why does fixed nonzero contamination impose cubic training-copy precision cost, and how do the earlier upper bounds fit?
+- **Understanding target:** Read F2, F3a and F3b as sufficient bounds in their respective regimes. Explain how the conditional mean and variance of the joint swap-sum threshold give the finite-copy upper bound, and how a rare unknown rank-$`r`$ tail raises the necessary likelihood threshold. Connect the cubic copy cost and the dimension floor to the matching law at fixed clean fraction; distinguish total risk from excess or a uniform varying-contamination law.
 - **Dependencies and story role:** M21, M22, M25, M27; this integrates the constructive guarantees with the earlier information limit.
-- **Conceptual connection:** The same spectral mechanism is used at different thresholds; resolving smaller thresholds costs more simulated evolution and more program copies.
-- **Source pointers:** [Finite-copy decision: F2](../science/finite_copy.md#f2-arbitrary-positive-clean-fraction), [F3](../science/finite_copy.md#f3-dependence-on-a-small-contamination-fraction), and [coarse-precision branch](../science/finite_copy.md#a-coarse-precision-branch-close-to-the-clean-problem); [resources: precision changes](../science/resources.md#what-changes-with-the-demanded-precision).
+- **Conceptual connection:** The former spectral filter is an attainable upper bound. The collective swap-sum threshold and the unequal-weight tail converse identify a matching precision mechanism, not a general optimality claim for density-matrix simulation.
+- **Source pointers:** [Finite-copy decision: F2](../science/finite_copy.md#f2-arbitrary-positive-clean-fraction), [F3](../science/finite_copy.md#f3-dependence-on-a-small-contamination-fraction), and [coarse-precision branch](../science/finite_copy.md#a-coarse-precision-branch-close-to-the-clean-problem); [resources: precision changes](../science/resources.md#what-changes-with-the-demanded-precision); [sharp finite-copy theorem](../science/finite_precision.md).
 
 ### M29 — The complete resource comparison
 
 - **Phase:** narrative/innovation.
 - **Central question:** What remains of the quantum learning comparison after every supplied copy, stored register, known gate and output is charged?
-- **Understanding target:** Distinguish active processing width from all retained training storage, add source and test preparation to processing and synthesis, and identify the single-bit output. Explain how the clean subfamily gives a compiler lower bound and why tomography reaches the coherent risk order at balanced rank.
+- **Understanding target:** Distinguish active processing width from all retained training storage, add source and test preparation to processing and synthesis, and identify the single-bit output. The collective threshold requires coherent access to all stored specimens, with known controlled partial swaps rather than free simulation. Explain how the clean subfamily gives a compiler lower bound and why tomography reaches the coherent risk order at balanced rank.
 - **Dependencies and story role:** M07, M12, M27, M28; this evaluates the full implementation and its correctly matched comparator.
 - **Conceptual connection:** The scientific benefit concerns the information that survives the train–test boundary; explicit preparation and storage charges keep that statement separate from free loading or hidden quantum memory.
 - **Source pointers:** [Resources](../science/resources.md), [precision and comparator scope](../science/resources.md#what-changes-with-the-demanded-precision), and [measurement-first construction](../science/flat_rank_training.md#measurement-first-and-a-spectral-threshold).
@@ -275,7 +275,7 @@ Watrous supplies the foundations. Rioul’s sharp scalar Rényi/variation fronti
 
 - **Phase:** narrative/innovation.
 - **Central question:** How does one source ambiguity produce different costs for pure-source recognition, balanced recognition and ordinary reflection?
-- **Understanding target:** State the exact pure-source floor and distinguish it from the balanced finite-copy law. Explain why balanced recognition is quadratic in weak contamination while the reflection error is linear and grows with batch size.
+- **Understanding target:** State the exact pure-source floor, matched fixed-contamination finite-copy order, and distinguish both from the balanced finite-copy law. Explain why balanced recognition is quadratic in weak contamination while the reflection error is linear and grows with batch size.
 - **Dependencies and story role:** M18, M19, M22, M23, M24, M27, M28, M29. This joins the pure-source results and the balanced comparison using their common specimen geometry.
 - **Conceptual connection:** The same training density can hide several clean sources. The output task determines which differences between those sources affect the loss.
-- **Source pointers:** [Pure-source precision floor](../science/precision_floor.md), [balanced recognition and reflection](../science/flat_rank_training.md#one-source-ambiguity-two-different-tasks), and [Watrous bridge](WATROUS_BRIDGE.md#from-a-ray-to-a-balanced-support).
+- **Source pointers:** [Pure-source precision floor](../science/precision_floor.md), [finite-copy precision](../science/finite_precision.md), [balanced recognition and reflection](../science/flat_rank_training.md#one-source-ambiguity-two-different-tasks), and [Watrous bridge](WATROUS_BRIDGE.md#from-a-ray-to-a-balanced-support).
