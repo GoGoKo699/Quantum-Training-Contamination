@@ -1,7 +1,7 @@
 {
   "status": "passed",
   "environment": {
-    "python": "3.12.14",
+    "python": "3.12.16",
     "numpy": "2.3.5",
     "scipy": "1.17.0"
   },
@@ -1191,8 +1191,8 @@
     "limits": "Finite entangled inputs check phase and reference conventions; they do not certify a diamond norm or a universal QPE tail theorem."
   },
   "documentation_checks": {
-    "markdown_pages": 17,
-    "local_links_checked": 212,
+    "markdown_pages": 18,
+    "local_links_checked": 232,
     "scope": "Local file/heading routes and balanced fences only; actual-host mathematical display is separate."
   },
   "learning_checks": {
@@ -1211,5 +1211,21 @@
     ],
     "known_personal_record_files_found": [],
     "scope": "Structural source checks only; scientific/pedagogical reading and actual hosted mathematical rendering are separate evidence."
+  },
+  "finite_precision_checks": {
+    "status": "passed",
+    "dense_matrix": {
+      "cases": 136,
+      "max_moment_error": 1.5543122344752192e-15,
+      "max_dephasing_error": 4.440892098500626e-16
+    },
+    "phase_compatibility": {
+      "witnesses": 180,
+      "worst_min_contaminant_eigenvalue": -1.777317253383187e-16
+    },
+    "weighted_tail": {
+      "cases": 882
+    },
+    "scope": "Finite representative cases; analytic theorem is separate."
   }
 }

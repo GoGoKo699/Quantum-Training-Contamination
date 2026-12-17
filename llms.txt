@@ -2,7 +2,7 @@
 
 Question: how does a finite circuit classify one later clean test from retained contaminated quantum training specimens, and what prediction error remains unavoidable?
 
-Implementation route: science/learner_circuit.md gives the input contract, registers, known controlled partial-SWAP gadget, positive-phase evolution, phase-register measurements, classical median and cutoff. Follow science/finite_copy.md for its achievable error bounds and science/resources.md for all stored copies, gate synthesis and source costs. The exact limiting minimax law is a separate route through science/precision_floor.md.
+Implementation route: science/learner_circuit.md gives the input contract, registers, known controlled partial-SWAP gadget, positive-phase evolution, phase-register measurements, classical median and cutoff. Follow science/finite_copy.md for its achievable error bounds and science/resources.md for all stored copies, gate synthesis and source costs. The exact limiting minimax law is a separate route through science/precision_floor.md. For sharp coherent sample complexity at fixed nonzero contamination, science/finite_precision.md gives a different collective threshold receiver and all-POVM lower bound.
 
 Authoritative routes:
 - README.md: computational task, finite learner and sufficient guarantee, exact prediction limit, reading routes and reproduction.
@@ -10,6 +10,7 @@ Authoritative routes:
 - science/learner_circuit.md: operational guide to the existing pure-source F1 circuit, with register layout, integer copy allocation, known gate sequence, phase decoding, one-bit output, resource and verification pointers.
 - science/precision_floor.md: exact finite-d asymptotic minimax law, compatibility reduction, inherited Renyi/TV extremal, finite phase adversary, fixed-d infinite-training attainability, uniform small-contamination law, fixed-a dimension expansion, reconstruction lower bounds.
 - science/commuting_comparison.md: same quantum experiment with [sigma,P]=0; exact risk min(d,floor(1/a))/(2d), unknown eigenbasis allowed, and classical point-target specialization.
+- science/finite_precision.md: matching fixed-a total-risk order Theta_a(max((N+1)^(-1/3),d^(-1/2))); collective star-swap threshold learner, exact conditional moments, rare hidden-tail weighted Haar likelihood converse, dimension crossover, controlled implementation and explicit charges.
 - science/finite_copy.md: F1 gap-free QPE decision and explicit copy allocation, reference-stable controlled partial-SWAP simulation, F2 fixed-risk construction, F3 contamination-sensitive sufficient precision bounds.
 - science/flat_rank_training.md: balanced dimension d=2r, contaminated flat source aP/r+(1-a)sigma, matching coherent and measurement-first minimax excess orders, exact limit at x=r(1-a)/a<1, and link to the reflection-channel consequence.
 - science/resources.md: N log2(d) offline sample storage, active versus total width, finite gate synthesis, source preparation NG_rho, one consumed test and classical output, inherited clean compiler comparator.
@@ -26,11 +27,11 @@ Preserve these distinctions:
 - The source is IID and contamination affects training only. Gates/storage and the later test are ideal under the stated model.
 - All N training copies arrive before the test. Active two-register processing does not remove N-register offline storage.
 - The output is one label for one consumed test; no reusable trained model or source calls after test arrival are supplied.
-- R_infinity is the fixed-d,a N-to-infinity limit. A subsequent fixed-a d-to-infinity expansion is not a joint finite-N optimum.
+- R_infinity is the fixed-d,a N-to-infinity limit. A subsequent fixed-a d-to-infinity expansion is not itself a joint finite-N optimum; the separate finite_precision theorem closes the order in N,d for fixed 0<a<1, not uniformly as a changes or for excess approaching the exact floor.
 - Risk includes the oracle error1/(2d); excess subtracts it. Vanishing absolute excess does not imply relative oracle accuracy.
 - Rioul supplies the exact scalar entropy/TV extremal. Ensemble ambiguity, minimax, DME and clean memory advantages are inherited.
 - Watrous is the only educational anchor. Primary research references supply attributed ingredients beyond the textbook; the learning pages do not replace the canonical science or relax its assumptions.
-- F1-F3 are pure-source achievable finite-copy bounds with explicit error charges. The separate balanced flat-rank model has a matched finite-copy minimax order for both learner classes.
+- F1-F3 are pure-source achievable finite-copy bounds with explicit error charges. The collective threshold theorem is optimal in sample order at fixed a<1, with independently charged gate work and offline storage. The separate balanced flat-rank model has a matched finite-copy minimax order for both learner classes.
 - The comparator may measure training collectively and retain unlimited classical information; its restriction is source-dependent quantum information across the train-test boundary.
 - A native-copy separation is not a generic speedup for classical data or an unconditional hardware runtime claim. Every source preparation remains charged.
 - Numerical checks test finite instances and circuit identities. Written proofs establish universal statements; neither tests nor this repository certify priority or external peer review.
