@@ -34,7 +34,7 @@ For an eigenvector test $`|j\rangle`$, the swap trace identity gives
 Indeed $`S_iS_k`$ is a three-cycle and its trace against the three product registers is $`\mathrm{Tr}(\rho^2|j\rangle\langle j|)`$. Both ordered products yield the same value. Therefore the outcome of the **one joint spectral measurement**, not independent individual swap tests, satisfies
 ```math
 \mathbb E_j X_N=\lambda_j,\qquad
-\operatorname{Var}_j(X_N)=\frac{1-\lambda_j^2}{N}\le\frac1N.
+\mathrm{Var}_j(X_N)=\frac{1-\lambda_j^2}{N}\le\frac1N.
 ```
 Positive-test probability on $`\lambda_j \lt 2t`$ is at most $`2t/a`$. On $`\lambda_j\ge2t`$ Chebyshev bounds the miss probability by $`4/(N\lambda_j^2)`$; summing with $`p_j`$ and using $`1/\lambda_j\le1/(2t)`$ on this set bounds the missed mass by $`2/(aNt)`$. Thus
 ```math
@@ -63,7 +63,7 @@ In dimension $`d=D+1`$ with known direction $`|0\rangle`$, let $`Q`$ be an unkno
 \rho_Q=v|0\rangle\langle0|+sQ/r,\qquad
 |\psi_\phi\rangle=\sqrt{1-b}|0\rangle+\sqrt b|\phi\rangle,
 ```
-where $`|\phi\rangle`$ is a Haar-uniform unit vector in $`\operatorname{im}Q`$, including its relative phase. The precise compatibility condition on this pure state is
+where $`|\phi\rangle`$ is a Haar-uniform unit vector in $`\mathrm{im}Q`$, including its relative phase. The precise compatibility condition on this pure state is
 ```math
 \langle\psi_\phi|\rho_Q^{-1}|\psi_\phi\rangle
 =(1-b)/v+br/s
