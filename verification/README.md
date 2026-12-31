@@ -97,3 +97,29 @@ The [rank and contamination comparison](../science/flat_rank_training.md) uses t
 Run `python verification/check_finite_precision.py`. The check constructs the sum of star swaps on explicit tensor spaces, verifies the exact conditional mean and variance using complex density matrices, tests dephasing of the test under the induced effect, and checks compatible pure-state witnesses with their common contaminated training density. The second block calculates the exact dimension-based branch probabilities and weighted Bayes risk using integer hook-content formulas. It checks the rare-tail likelihood and Markov bound for representative budgets, ranks and dimensions, including zero copies.
 
 The script does not model gate or storage noise, verify global priority, or prove the asymptotic theorem. See [finite-copy precision](../science/finite_precision.md) for the analytical scope.
+
+## vanishing-contamination
+
+[Proof](../science/vanishing-contamination.md) · [Script](check_vanishing_contamination.py)
+
+Three biased training qudits with spectrum (.8,.1,.07,.03), a fourth maximally mixed test, and star swaps defined by literal tensor-factor exchanges. Simultaneously resolve the training central swap sum and the star by diagonalizing a separating linear combination on 256 basis strings. Read conditional spectral masses by trace, without branching formulas. A 1e-10 allowance exceeds eigensolver and trace rounding against unit-spaced eigenvalues. An earlier trial using biased word insertion gave different probabilities. It was invalid because a last uniform letter after biased letters need not implement the quantum conditional trace. For example an initially constant smallest letter would force row addition by ordinary word insertion. Direct spectral traces replace that reference.
+
+Run with Python 3.11 or later and NumPy at the repository root, keeping assertions enabled.
+
+```bash
+python3 verification/check_vanishing_contamination.py
+```
+
+Expected output follows.
+
+```text
+(3,) 3 0.4375
+(3,) -1 0.5625
+(2, 1) 2 0.5625
+(2, 1) 0 0.25
+(2, 1) -2 0.1875
+(1, 1, 1) 1 0.9375
+(1, 1, 1) -3 0.0625
+```
+
+Checks finite branching. The theorem concerns order of total risk and does not identify a difference from the exact clean optimum.

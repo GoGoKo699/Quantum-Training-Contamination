@@ -23,3 +23,9 @@ The single educational anchor is **John Watrous, *The Theory of Quantum Informat
 The tutorial develops the pure-source experiment. The milestone map extends that route to balanced-rank recognition, including the matched finite-copy rates and the distinction between recognition error and reflection error.
 
 The worked qubit example first supplies the exact training matrix to explain its optimal limiting decision. It then connects that decision to the existing finite-copy spectral filter, which receives specimens rather than a classical eigenbasis. The exact limiting law, sufficient finite-copy budgets, matched fixed-contamination precision order and train–test memory comparison retain their separate guarantees.
+
+## How clean must training become?
+
+For d much larger than N, insert h equal to the inverse square root of N, then to the inverse cube root. Which term first exceeds the clean error and which changes the best threshold?
+
+[Starting result](../science/finite_precision.md) · [Solution](../science/vanishing-contamination.md) · [Finite example](../verification/check_vanishing_contamination.py)
