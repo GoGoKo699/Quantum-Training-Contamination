@@ -129,6 +129,12 @@ The [verification guide](verification/README.md) explains independent compatible
 
 Both models use native unknown quantum specimens, IID contamination confined to training, ideal processing, and one consumed prediction against a maximally mixed background. All training copies arrive before the test. The coherent constructions store those copies, with active width and total storage charged separately. The compiler may measure the training systems collectively and retain an unrestricted classical record.
 
+## How clean must training become?
+
+When the contaminant fraction h tends to zero, the excess scale in total recognition risk is min(h², h max(N^(−1/3), d^(−1/2))) on top of the clean order. The inverse-cubic regime therefore has a moving boundary.
+
+[Proof and scope](science/vanishing-contamination.md) · [Reproduce the calculation](verification/README.md#vanishing-contamination)
+
 ## Purpose and contact
 
 This repository serves as a record of the work and a guide for the author’s self-directed learning. For discussion or potential collaboration, please contact Ruge Lin at [gogoko699@gmail.com](mailto:gogoko699@gmail.com).

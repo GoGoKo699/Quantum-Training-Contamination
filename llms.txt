@@ -35,3 +35,8 @@ Preserve these distinctions:
 - The comparator may measure training collectively and retain unlimited classical information; its restriction is source-dependent quantum information across the train-test boundary.
 - A native-copy separation is not a generic speedup for classical data or an unconditional hardware runtime claim. Every source preparation remains charged.
 - Numerical checks test finite instances and circuit identities. Written proofs establish universal statements; neither tests nor this repository certify priority or external peer review.
+
+## How clean must training become?
+
+- [Argument and assumptions](science/vanishing-contamination.md) — When the contaminant fraction h tends to zero, the excess scale in total recognition risk is min(h², h max(N^(−1/3), d^(−1/2))) on top of the clean order. The inverse-cubic regime therefore has a moving boundary.
+- [Finite example](verification/check_vanishing_contamination.py) — Checks finite branching. The theorem concerns order of total risk and does not identify a difference from the exact clean optimum.

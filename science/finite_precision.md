@@ -105,3 +105,7 @@ The theorem is analytic and all-joint-measurement. Classical compilation is not 
 The rank-$`r`$ Haar likelihood and the star-transposition content spectrum are inherited from [the clean flat-rank Q1 proof](https://github.com/GoGoKo699/Quantum-Classification-Rank-Limits/blob/38d4ac0643ce1c70dde6bf916aafa92c48dba6f0/science/exact_classifier.md). The finite decision here uses a positive threshold rather than the sign of the swap sum, and the converse uses an unequal-weight tail created by compatible pure targets. The [related-work account](../references/related_work.md#finite-copy-precision-at-fixed-contamination) describes the distinction from existing template learning and copy-based Helstrom constructions.
 
 Run `python verification/check_finite_precision.py` to independently reconstruct explicit swaps on small tensor spaces, validate phase-averaged compatible sources and check weighted branch probabilities from integer representation dimensions. The checks supplement the analytic proof; they do not establish the theorem by numerical sampling.
+
+## How clean must training become?
+
+When the contaminant fraction h tends to zero, the excess scale in total recognition risk is min(h², h max(N^(−1/3), d^(−1/2))) on top of the clean order. The inverse-cubic regime therefore has a moving boundary. See the [derivation and assumptions](vanishing-contamination.md).
