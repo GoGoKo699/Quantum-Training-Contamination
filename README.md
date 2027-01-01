@@ -12,6 +12,14 @@ where the hidden contaminant $`\sigma`$ is arbitrary. All training specimens arr
 
 The learner retains the training specimens and consumes them in a circuit of known partial SWAPs, phase estimation, measurements and classical thresholding. It returns one prediction without reconstructing the clean state. This repository gives the finite construction and its resource costs, then determines the prediction error that remains when different clean sources emit exactly the same training density matrix.
 
+## When clean training becomes rare
+
+For clean fraction a ≤ 1/2 the minimax risk vanishes exactly when both Na² and da diverge, with uniform rates for the sample and dimension penalties.
+
+[Read the argument](science/rare-clean.md) · [Check the example](verification/check_rare_clean.py)
+
+Run `python3 verification/check_rare_clean.py` from the repository root.
+
 ## Sharp finite-copy precision at fixed contamination
 
 For every fixed $`0 \lt a \lt1`$ and $`d\ge2`$ the optimal joint quantum decision has expected total risk
