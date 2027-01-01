@@ -40,3 +40,6 @@ Preserve these distinctions:
 
 - [Argument and assumptions](science/vanishing-contamination.md) — When the contaminant fraction h tends to zero, the excess scale in total recognition risk is min(h², h max(N^(−1/3), d^(−1/2))) on top of the clean order. The inverse-cubic regime therefore has a moving boundary.
 - [Finite example](verification/check_vanishing_contamination.py) — Checks finite branching. The theorem concerns order of total risk and does not identify a difference from the exact clean optimum.
+
+For clean fraction a ≤ 1/2 the minimax risk vanishes exactly when both Na² and da diverge, with uniform rates for the sample and dimension penalties.
+https://github.com/GoGoKo699/Quantum-Training-Contamination/blob/main/science/rare-clean.md
